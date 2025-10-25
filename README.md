@@ -1,29 +1,18 @@
-<h1 align="center">Welcome to todo list 👋</h1>
-<p>
-  <a href="https://www.npmjs.com/package/todo list" target="_blank">
-    <img alt="Version" src="https://img.shields.io/npm/v/todo list.svg">
-  </a>
-</p>
+# i-Task: todo aap
 
-> a simple todo app using react and tailwind
+A simple todo app with CRUD operations.
 
-### ✨ [Demo](npx readme-md-generator)
+## 🌐 Live Demo
+[🔗 View Live](https://todo-app-five-iota-13.vercel.app/)
 
-## Install
+## 🧰 Tech Stack
+- React 
+- Tailwind CSS
+- Vercel (Hosting)
 
-```sh
+## ⚙️ Installation
+```bash
+git clone https://github.com/Nezaal/todo-app.git
+cd todo-app
 npm install
-```
-
-## Author
-
-👤 **nezaal**
-
-* Github: [@nezaal](https://github.com/nezaal)
-
-## Show your support
-
-Give a ⭐️ if this project helped you!
-
-***
-_This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
+npm run dev
